@@ -4,6 +4,5 @@ Command:
 
 Issues:
 
-* `dtrace: failed to initialize dtrace: DTrace requires additional privileges`
-- try sudo
+* `dtrace: failed to initialize dtrace: DTrace requires additional privileges` - try sudo
 
